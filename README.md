@@ -25,18 +25,24 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 
 
 ## 最近更新
+- [依然要和世界相爱一场](https://github.com/myogg/moon/issues/19)--2026-12-25
+- [依然要和世界相爱一场](https://github.com/myogg/moon/issues/18)--2026-12-25
 - [铭记长津湖，致敬最可爱的人](https://github.com/myogg/moon/issues/17)--2026-12-25
 - [星月连珠](https://github.com/myogg/moon/issues/16)--2026-11-29
 - [开发者 yetone 把 AI 垃圾账号收进苦役池](https://github.com/myogg/moon/issues/15)--2026-11-29
-- [macOS 版 Telegram 新增隐藏对话功能](https://github.com/myogg/moon/issues/14)--2026-11-20
-- [我有歌，你有故事吗！](https://github.com/myogg/moon/issues/13)--2026-11-20
 ## 技术文章
 
 - [开发者 yetone 把 AI 垃圾账号收进苦役池](https://github.com/myogg/moon/issues/15)--2026-11-29
 - [macOS 版 Telegram 新增隐藏对话功能](https://github.com/myogg/moon/issues/14)--2026-11-20
 ## 日记
 
+- [依然要和世界相爱一场](https://github.com/myogg/moon/issues/19)--2026-12-25
+- [依然要和世界相爱一场](https://github.com/myogg/moon/issues/18)--2026-12-25
 - [铭记长津湖，致敬最可爱的人](https://github.com/myogg/moon/issues/17)--2026-12-25
 - [星月连珠](https://github.com/myogg/moon/issues/16)--2026-11-29
 - [我有歌，你有故事吗！](https://github.com/myogg/moon/issues/13)--2026-11-20
+<details><summary>显示更多</summary>
+
 - [我是不是老了](https://github.com/myogg/moon/issues/7)--2026-08-06
+</details>
+
