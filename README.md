@@ -25,18 +25,23 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 
 
 ## 最近更新
+- [Anthropic 移除 Claude 桌面端反欺诈测试代码](https://github.com/myogg/moon/issues/24)--2026-12-29
 - [索尼 α7S IV 可能即将发布](https://github.com/myogg/moon/issues/23)--2026-12-29
 - [哪个解释，让你从此换了个角度看世界？](https://github.com/myogg/moon/issues/22)--2026-12-28
 - [AI解决马桶水溅屁股难题](https://github.com/myogg/moon/issues/21)--2026-12-28
 - [Google Antigravity 开放云端部署：用自然语言创建应用，最多可免费发布 10 个](https://github.com/myogg/moon/issues/20)--2026-12-27
-- [依然要和世界相爱一场](https://github.com/myogg/moon/issues/18)--2026-12-25
 ## 技术文章
 
+- [Anthropic 移除 Claude 桌面端反欺诈测试代码](https://github.com/myogg/moon/issues/24)--2026-12-29
 - [索尼 α7S IV 可能即将发布](https://github.com/myogg/moon/issues/23)--2026-12-29
 - [AI解决马桶水溅屁股难题](https://github.com/myogg/moon/issues/21)--2026-12-28
 - [Google Antigravity 开放云端部署：用自然语言创建应用，最多可免费发布 10 个](https://github.com/myogg/moon/issues/20)--2026-12-27
 - [开发者 yetone 把 AI 垃圾账号收进苦役池](https://github.com/myogg/moon/issues/15)--2026-11-29
+<details><summary>显示更多</summary>
+
 - [macOS 版 Telegram 新增隐藏对话功能](https://github.com/myogg/moon/issues/14)--2026-11-20
+</details>
+
 ## 一些思考
 
 - [哪个解释，让你从此换了个角度看世界？](https://github.com/myogg/moon/issues/22)--2026-12-28
