@@ -25,13 +25,14 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 
 
 ## 最近更新
+- [索尼 α7S IV 可能即将发布](https://github.com/myogg/moon/issues/23)--2026-12-29
 - [哪个解释，让你从此换了个角度看世界？](https://github.com/myogg/moon/issues/22)--2026-12-28
 - [AI解决马桶水溅屁股难题](https://github.com/myogg/moon/issues/21)--2026-12-28
 - [Google Antigravity 开放云端部署：用自然语言创建应用，最多可免费发布 10 个](https://github.com/myogg/moon/issues/20)--2026-12-27
 - [依然要和世界相爱一场](https://github.com/myogg/moon/issues/18)--2026-12-25
-- [铭记长津湖，致敬最可爱的人](https://github.com/myogg/moon/issues/17)--2026-12-25
 ## 技术文章
 
+- [索尼 α7S IV 可能即将发布](https://github.com/myogg/moon/issues/23)--2026-12-29
 - [AI解决马桶水溅屁股难题](https://github.com/myogg/moon/issues/21)--2026-12-28
 - [Google Antigravity 开放云端部署：用自然语言创建应用，最多可免费发布 10 个](https://github.com/myogg/moon/issues/20)--2026-12-27
 - [开发者 yetone 把 AI 垃圾账号收进苦役池](https://github.com/myogg/moon/issues/15)--2026-11-29
