@@ -1,5 +1,8 @@
 ## [Moon](https://myogg.github.io/moon)
-My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues and GitHub Actions. Original articles may be shared and adapted for non-commercial purposes without required attribution; commercial use requires separate permission. [Content use](https://msn.qzz.io/copyright/)
+My personal blog ([About Me](https://github.com/myogg/moon/issues/1)) using issues and GitHub Actions.
+
+Original articles and other original works by the author are governed by **JX NC 1.0 — Jiang Xiaoxiao NonCommercial 1.0（姜小小非商业性使用 1.0 许可协议）**. They may be read, copied, reposted, shared, and distributed for non-commercial purposes without attribution or a source citation. **Commercial use is prohibited.** See [CONTENT-LICENSE.md](CONTENT-LICENSE.md). Third-party content and software remain under their respective licenses.
+
 [Things I like](https://github.com/myogg/moon/issues/1)
 ![image](https://github.com/user-attachments/assets/a168bf11-661e-4566-b042-7fc9544de528)
 [RSS Feed](https://raw.githubusercontent.com/myogg/moon/master/feed.xml)
@@ -51,7 +54,6 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 - [逛博客时发现的一句话](https://github.com/myogg/moon/issues/29)--2026-12-30
 - [2027，重新出发](https://github.com/myogg/moon/issues/28)--2026-12-30
 - [岁月有声，见字如面](https://github.com/myogg/moon/issues/27)--2026-12-29
-- [你的 WorkBuddy 来信已送达！](https://github.com/myogg/moon/issues/26)--2026-12-29
 - [放假了，2027年见！](https://github.com/myogg/moon/issues/25)--2026-12-29
 <details><summary>显示更多</summary>
 
@@ -61,4 +63,3 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 - [我有歌，你有故事吗！](https://github.com/myogg/moon/issues/13)--2026-11-20
 - [我是不是老了](https://github.com/myogg/moon/issues/7)--2026-08-06
 </details>
-
