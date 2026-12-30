@@ -25,11 +25,11 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 
 
 ## 最近更新
+- [2027，重新出发](https://github.com/myogg/moon/issues/28)--2026-12-30
 - [岁月有声，见字如面](https://github.com/myogg/moon/issues/27)--2026-12-29
 - [你的 WorkBuddy 来信已送达！](https://github.com/myogg/moon/issues/26)--2026-12-29
 - [放假了，2027年见！](https://github.com/myogg/moon/issues/25)--2026-12-29
 - [Anthropic 移除 Claude 桌面端反欺诈测试代码](https://github.com/myogg/moon/issues/24)--2026-12-29
-- [索尼 α7S IV 可能即将发布](https://github.com/myogg/moon/issues/23)--2026-12-29
 ## 技术文章
 
 - [Anthropic 移除 Claude 桌面端反欺诈测试代码](https://github.com/myogg/moon/issues/24)--2026-12-29
@@ -47,13 +47,14 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 - [哪个解释，让你从此换了个角度看世界？](https://github.com/myogg/moon/issues/22)--2026-12-28
 ## 日记
 
+- [2027，重新出发](https://github.com/myogg/moon/issues/28)--2026-12-30
 - [岁月有声，见字如面](https://github.com/myogg/moon/issues/27)--2026-12-29
 - [你的 WorkBuddy 来信已送达！](https://github.com/myogg/moon/issues/26)--2026-12-29
 - [放假了，2027年见！](https://github.com/myogg/moon/issues/25)--2026-12-29
 - [依然要和世界相爱一场](https://github.com/myogg/moon/issues/18)--2026-12-25
-- [铭记长津湖，致敬最可爱的人](https://github.com/myogg/moon/issues/17)--2026-12-25
 <details><summary>显示更多</summary>
 
+- [铭记长津湖，致敬最可爱的人](https://github.com/myogg/moon/issues/17)--2026-12-25
 - [星月连珠](https://github.com/myogg/moon/issues/16)--2026-11-29
 - [我有歌，你有故事吗！](https://github.com/myogg/moon/issues/13)--2026-11-20
 - [我是不是老了](https://github.com/myogg/moon/issues/7)--2026-08-06
