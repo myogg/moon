@@ -7,7 +7,7 @@ Original articles and other original works by the author are governed by **JX NC
 ![image](https://github.com/user-attachments/assets/a168bf11-661e-4566-b042-7fc9544de528)
 [RSS Feed](https://raw.githubusercontent.com/myogg/moon/master/feed.xml)
 
-## [友情链接](https://github.com/myogg/gitblog/issues/3)
+## 友情链接
 <details><summary>显示</summary>
 <table>
 <thead>
@@ -63,3 +63,7 @@ Original articles and other original works by the author are governed by **JX NC
 - [我有歌，你有故事吗！](https://github.com/myogg/moon/issues/13)--2026-11-20
 - [我是不是老了](https://github.com/myogg/moon/issues/7)--2026-08-06
 </details>
+
+---
+
+© 2026 姜小小的博客 · [JX NC 1.0](https://github.com/myogg/moon/blob/master/CONTENT-LICENSE.md)
