@@ -1,5 +1,5 @@
 ## [Moon](https://myogg.github.io/moon)
-My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues and GitHub Actions. Original articles may be shared and adapted for non-commercial purposes without required attribution; commercial use requires separate permission. [Content use](https://msn.qzz.io/copyright/)
+My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues and GitHub Actions. Original articles may be shared and adapted for non-commercial purposes without required attribution; commercial use requires separate permission. [JX NC 1.0](https://msn.qzz.io/copyright/)
 [Things I like](https://github.com/myogg/moon/issues/1)
 ![image](https://github.com/user-attachments/assets/a168bf11-661e-4566-b042-7fc9544de528)
 [RSS Feed](https://raw.githubusercontent.com/myogg/moon/master/feed.xml)
@@ -62,4 +62,3 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 - [我有歌，你有故事吗！](https://github.com/myogg/moon/issues/13)--2026-11-20
 - [我是不是老了](https://github.com/myogg/moon/issues/7)--2026-08-06
 </details>
-
