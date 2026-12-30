@@ -10,7 +10,7 @@ from lxml.etree import CDATA
 from marko.ext.gfm import gfm as marko
 
 MD_HEAD = """## [Moon](https://myogg.github.io/moon)
-My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues and GitHub Actions. Original articles may be shared and adapted for non-commercial purposes without required attribution; commercial use requires separate permission. [Content use](https://msn.qzz.io/copyright/)
+My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues and GitHub Actions. Original articles may be shared and adapted for non-commercial purposes without required attribution; commercial use requires separate permission. [JX NC 1.0](https://msn.qzz.io/copyright/)
 [Things I like](https://github.com/myogg/moon/issues/1)
 ![image](https://github.com/user-attachments/assets/a168bf11-661e-4566-b042-7fc9544de528)
 [RSS Feed](https://raw.githubusercontent.com/{repo_name}/master/feed.xml)
@@ -301,7 +301,7 @@ def main(token, repo_name, issue_number=None, dir_name=BACKUP_DIR):
 
     generate_rss_feed(repo, "feed.xml", me)
     to_generate_issues = get_to_generate_issues(repo, dir_name, issue_number)
-
+    
     # save md files to backup folder
     for issue in to_generate_issues:
         save_issue(issue, me, dir_name)
