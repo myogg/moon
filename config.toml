@@ -13,7 +13,7 @@ even_menu = [
     {url = "$BASE_URL/tags/top/", name = "Top"},
     {url = "$BASE_URL/issue-2/", name = "About"},
     {url = "$BASE_URL/issue-3/", name = "Friends"},
-    {url = "$BASE_URL/copyright/", name = "内容使用说明"},
+    {url = "$BASE_URL/copyright/", name = "JX NC 1.0"},
 ]
 [markdown]
 highlight_code = true
