@@ -10,6 +10,7 @@ interface Props {
 
 const { title = SITE_TITLE, description = SITE_DESCRIPTION } = Astro.props;
 const pageTitle = title === SITE_TITLE ? title : title + " | " + SITE_TITLE;
+const navigation = MENU.filter((item) => item.name.trim().toLowerCase() !== "top");
 ---
 
 <!doctype html>
@@ -27,12 +28,12 @@ const pageTitle = title === SITE_TITLE ? title : title + " | " + SITE_TITLE;
       <header id="header">
         <a class="logo" href={withBase("")} aria-label={SITE_TITLE}></a>
         <nav class="menu" aria-label="Main navigation">
-          <ul>{MENU.map((item) => <li><a href={withBase(item.url)}>{item.name}</a></li>)}</ul>
+          <ul>{navigation.map((item) => <li><a href={withBase(item.url)}>{item.name}</a></li>)}</ul>
         </nav>
         <details class="mobile-menu">
           <summary aria-label="Open navigation"><span></span><span></span><span></span></summary>
           <nav aria-label="Mobile navigation">
-            <ul>{MENU.map((item) => <li><a href={withBase(item.url)}>{item.name}</a></li>)}</ul>
+            <ul>{navigation.map((item) => <li><a href={withBase(item.url)}>{item.name}</a></li>)}</ul>
           </nav>
         </details>
       </header>
