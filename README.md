@@ -1,5 +1,5 @@
 ## [Moon](https://myogg.github.io/moon)
-My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues and GitHub Actions. Original articles may be shared and adapted for non-commercial purposes without required attribution; commercial use requires separate permission. [JX NC 1.0](https://msn.qzz.io/copyright/)
+My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues and GitHub Actions. JX NBY-NC 1.0 permits non-commercial use, reposting, copying, modification, sharing, and distribution by any person or organization, without prior authorization or attribution. Commercial use is prohibited. [JX NBY-NC 1.0](https://msn.qzz.io/copyright/)
 [Things I like](https://github.com/myogg/moon/issues/1)
 ![image](https://github.com/user-attachments/assets/a168bf11-661e-4566-b042-7fc9544de528)
 [RSS Feed](https://raw.githubusercontent.com/myogg/moon/master/feed.xml)
