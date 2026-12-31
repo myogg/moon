@@ -10,7 +10,7 @@ interface Props {
 
 const { title = SITE_TITLE, description = SITE_DESCRIPTION } = Astro.props;
 const pageTitle = title === SITE_TITLE ? title : title + " | " + SITE_TITLE;
-const navigation = MENU.filter((item) => item.name.trim().toLowerCase() !== "top");
+const navigation = MENU.filter((item) => !["top", "about"].includes(item.name.trim().toLowerCase()));
 ---
 
 <!doctype html>
