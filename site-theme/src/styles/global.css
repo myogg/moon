@@ -87,12 +87,21 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
 @media (max-width: 800px) {
   html { border-top: 0; }
   .container { width: 100%; }
-  #header { min-height: 50px; padding: 0; box-shadow: 0 2px 2px #cacaca; align-items: center; }
-  .logo { display: none; }
-  .menu { display: block; width: 100%; }
-  .menu ul { flex-wrap: nowrap; justify-content: center; gap: 0 20px; padding: 0 12px; white-space: nowrap; }
-  .menu a { font-size: 15px; }
-  .mobile-menu { display: none; }
+  #header { min-height: 50px; padding: 0; box-shadow: 0 2px 2px #cacaca; }
+  .logo, .menu { display: none; }
+  .mobile-menu { display: block; width: 100%; }
+  .mobile-menu summary { position: relative; width: 50px; height: 50px; cursor: pointer; list-style: none; }
+  .mobile-menu summary::-webkit-details-marker { display: none; }
+  .mobile-menu summary span { position: absolute; left: 15px; width: 20px; height: 1px; background: var(--accent); transition: transform .2s ease; }
+  .mobile-menu summary span:nth-child(1) { top: 19px; }
+  .mobile-menu summary span:nth-child(2) { top: 25px; }
+  .mobile-menu summary span:nth-child(3) { top: 31px; }
+  .mobile-menu[open] summary span:nth-child(1) { top: 25px; transform: rotate(45deg); }
+  .mobile-menu[open] summary span:nth-child(2) { opacity: 0; }
+  .mobile-menu[open] summary span:nth-child(3) { top: 25px; transform: rotate(-45deg); }
+  .mobile-menu nav { border-top: 1px solid var(--soft); background: var(--paper); }
+  .mobile-menu ul { margin: 0; padding: 0; list-style: none; }
+  .mobile-menu li { padding: 10px 30px; border-bottom: 1px solid var(--soft); }
   .content { padding-top: 2rem; }
   .comment-item { margin-inline: 0; }
   .comment-author { width: 70px; flex-basis: 70px; }
