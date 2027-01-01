@@ -61,7 +61,7 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
 .reaction-count { color: #666; }
 .post-comments { margin: 2rem 0; border-top: 1px solid var(--line); }
 .comment-item { display: flex; gap: 1rem; margin: 2rem 1rem; content-visibility: auto; contain-intrinsic-size: auto 110px; }
-.comment-author { width: 84px; flex: 0 0 84px; overflow-wrap: anywhere; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 12px; }
+.comment-author { width: 84px; flex: 0 0 84px; overflow-wrap: anywhere; font-family: "Nunito", sans-serif; font-size: 12px; }
 .comment-author img { display: block; width: 64px; border-radius: 2px; }
 .comment-date { display: block; color: var(--muted); }
 .comment-content { flex: 1; margin: 0; padding: 8px 1rem; border: 1px solid #d7d7d7; border-radius: 4px; box-shadow: 0 2px 4px rgb(0 0 0 / 20%); white-space: pre-wrap; }
