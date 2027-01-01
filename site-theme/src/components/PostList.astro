@@ -15,10 +15,6 @@ const pageURL = (number: number) => number === 1 ? withBase("") : withBase("page
 <div class="posts">
   {issues.length === 0 ? <p class="empty">No issues matched the selected filters.</p> : issues.map((issue) => (
     <article class="post post-list-item">
-      <header class="post__header">
-        <h2 class="post__title"><a href={withBase("issue-" + issue.data.number + "/")}>{issue.data.title}</a></h2>
-      </header>
-      {issue.data.description?.trim() && issue.data.description.trim() !== issue.data.title.trim() && <p class="post__excerpt">{issue.data.description}</p>}
       <div class="post__meta">
         <time datetime={issue.data.createdAt.toISOString()}>{issue.data.createdAt.toISOString().slice(0, 10).replaceAll("-", ".")}</time>
         {issue.data.tags.length > 0 && (
@@ -27,6 +23,10 @@ const pageURL = (number: number) => number === 1 ? withBase("") : withBase("page
           </div>
         )}
       </div>
+      <header class="post__header">
+        <h2 class="post__title"><a href={withBase("issue-" + issue.data.number + "/")}>{issue.data.title}</a></h2>
+      </header>
+      {issue.data.description?.trim() && issue.data.description.trim() !== issue.data.title.trim() && <p class="post__excerpt">{issue.data.description}</p>}
     </article>
   ))}
 </div>
