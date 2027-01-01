@@ -18,7 +18,7 @@ const pageURL = (number: number) => number === 1 ? withBase("") : withBase("page
       <header class="post__header">
         <h2 class="post__title"><a href={withBase("issue-" + issue.data.number + "/")}>{issue.data.title}</a></h2>
       </header>
-      {issue.data.description && <p class="post__excerpt">{issue.data.description}</p>}
+      {issue.data.description?.trim() && issue.data.description.trim() !== issue.data.title.trim() && <p class="post__excerpt">{issue.data.description}</p>}
       <div class="post__meta">
         <time datetime={issue.data.createdAt.toISOString()}>{issue.data.createdAt.toISOString().slice(0, 10).replaceAll("-", ".")}</time>
         {issue.data.tags.length > 0 && (
