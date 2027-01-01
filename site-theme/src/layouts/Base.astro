@@ -21,6 +21,9 @@ const navigation = MENU.filter((item) => !["home", "top"].includes(item.name.tri
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
     <meta name="color-scheme" content="light dark" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
     {FEED && <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href={withBase("rss.xml")} />}
     <title>{pageTitle}</title>
   </head>
