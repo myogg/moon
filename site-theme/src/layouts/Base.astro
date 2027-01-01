@@ -20,13 +20,16 @@ const navigation = MENU.filter((item) => !["top", "about"].includes(item.name.tr
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
     {FEED && <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href={withBase("rss.xml")} />}
     <title>{pageTitle}</title>
   </head>
   <body>
     <div class="container">
       <header id="header">
-        <a class="logo" href={withBase("")} aria-label={SITE_TITLE}></a>
+        <a class="logo" href={withBase("")} aria-label={SITE_TITLE}>{SITE_TITLE}</a>
         <nav class="menu" aria-label="Main navigation">
           <ul>{navigation.map((item) => <li><a href={withBase(item.url)}>{item.name}</a></li>)}</ul>
         </nav>
