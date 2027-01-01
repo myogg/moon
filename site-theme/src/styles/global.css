@@ -15,7 +15,7 @@ body { margin: 0; min-width: 280px; line-height: 1.5; background: var(--paper); 
 a { color: var(--accent); text-decoration: none; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 img { max-width: 100%; height: auto; vertical-align: middle; }
-.container { width: 800px; margin: 0 auto; padding-bottom: 4rem; }
+.container { position: relative; z-index: 1; width: 800px; margin: 0 auto; padding-bottom: 4rem; }
 #header { display: flex; justify-content: space-between; min-height: 88px; padding: 20px; }
 .logo { flex: 1 1 auto; font-family: "Nunito", sans-serif; font-size: 0; font-weight: 600; }
 .menu { align-self: flex-start; }
