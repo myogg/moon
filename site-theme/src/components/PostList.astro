@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content";
-import { withBase } from "../lib/urls";
+import { tagSlug, withBase } from "../lib/urls";
 
 interface Props {
   issues: CollectionEntry<"issues">[];
@@ -16,13 +16,17 @@ const pageURL = (number: number) => number === 1 ? withBase("") : withBase("page
   {issues.length === 0 ? <p class="empty">No issues matched the selected filters.</p> : issues.map((issue) => (
     <article class="post post-list-item">
       <header class="post__header">
-        <h1 class="post__title"><a href={withBase("issue-" + issue.data.number + "/")}>{issue.data.title}</a></h1>
-        <div class="post__meta">
-          <time datetime={issue.data.createdAt.toISOString()}>{issue.data.createdAt.toISOString().slice(0, 10)}</time>
-          <span class="post__source"><a href={issue.data.issueUrl}>read the source issue</a></span>
-        </div>
+        <h2 class="post__title"><a href={withBase("issue-" + issue.data.number + "/")}>{issue.data.title}</a></h2>
       </header>
-      <div class="read-more"><a href={withBase("issue-" + issue.data.number + "/")}>Read more...</a></div>
+      {issue.data.description && <p class="post__excerpt">{issue.data.description}</p>}
+      <div class="post__meta">
+        <time datetime={issue.data.createdAt.toISOString()}>{issue.data.createdAt.toISOString().slice(0, 10).replaceAll("-", ".")}</time>
+        {issue.data.tags.length > 0 && (
+          <div class="post__tags">
+            {issue.data.tags.map((tag) => <a href={withBase("tags/" + tagSlug(tag) + "/")}>#{tag}</a>)}
+          </div>
+        )}
+      </div>
     </article>
   ))}
 </div>
