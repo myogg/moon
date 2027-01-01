@@ -5,7 +5,7 @@
   --line: #e6e6e6;
   --paper: #fefefe;
   --soft: #f8f5ec;
-  font-family: Athelas, "Songti SC", STHeiti, "Microsoft Yahei", serif;
+  font-family: "Nunito", Athelas, "Songti SC", STHeiti, "Microsoft Yahei", serif;
   color: var(--ink);
   background: var(--paper);
 }
@@ -41,7 +41,7 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
 .post + .post { border-top: 1px solid var(--line); }
 .post__title { display: inline-block; margin: 0; color: var(--ink); font-size: 26px; font-weight: 400; vertical-align: middle; }
 .post__title a { position: relative; z-index: 1; color: var(--ink); }
-.post__meta { color: var(--muted); font-family: ui-sans-serif, system-ui, sans-serif; font-size: 14px; }
+.post__meta { color: var(--muted); font-family: "Nunito", sans-serif; font-size: 14px; }
 .post__source { padding: 0 12px; }
 .read-more { margin-top: 1rem; }
 .read-more a { font-size: 1.1rem; }
