@@ -3,16 +3,124 @@ import Base from "../layouts/Base.astro";
 ---
 
 <Base title="JX NBY-NC 1.0" description="JX NBY-NC 1.0 非商业性使用许可协议">
-  <article class="post text-left">
-    <header class="post__header">
-      <h1 class="post__title">JX NBY-NC 1.0</h1>
+  <article class="license-page">
+    <header class="license-heading">
+      <p class="license-kicker">A SIMPLE LICENSE · 使用许可</p>
+      <h1>JX NBY-NC <span>1.0</span></h1>
+      <p class="license-english">Jiang Xiaoxiao No Attribution – NonCommercial 1.0</p>
+      <p class="license-chinese">姜小小免署名－非商业性使用 1.0 许可协议</p>
     </header>
-    <div class="post__body text-left">
-      <p><strong>Jiang Xiaoxiao No Attribution – NonCommercial 1.0</strong></p>
-      <p><strong>姜小小免署名－非商业性使用 1.0 许可协议</strong></p>
-      <p>· 允许任何个人或组织出于非商业目的使用、转载、复制、修改、分享和传播。</p>
-      <p>· 无需获得作者授权，无需署名或注明出处。</p>
-      <p>· 禁止任何商业用途。</p>
-    </div>
+
+    <div class="license-divider"></div>
+
+    <section class="license-terms" aria-label="使用条款">
+      <h2>使用条款</h2>
+      <ol>
+        <li>
+          <span class="term-number">01</span>
+          <p>允许任何个人或组织出于非商业目的使用、转载、复制、修改、分享和传播。</p>
+        </li>
+        <li>
+          <span class="term-number">02</span>
+          <p>无需获得作者授权，无需署名或注明出处。</p>
+        </li>
+        <li>
+          <span class="term-number">03</span>
+          <p>禁止任何商业用途。</p>
+        </li>
+      </ol>
+    </section>
   </article>
+  <style>
+    .license-page {
+      max-width: 680px;
+      margin: 1.5rem auto 3rem;
+      padding: clamp(1.5rem, 5vw, 3rem);
+      border: 1px solid #e9e3d8;
+      background: #fdfbf7;
+      color: #39434b;
+    }
+    .license-heading { text-align: center; }
+    .license-kicker {
+      margin: 0 0 1.6rem;
+      color: #a17b62;
+      font-family: "Nunito", sans-serif;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+    }
+    .license-heading h1 {
+      margin: 0;
+      color: #34495e;
+      font-family: "Nunito", sans-serif;
+      font-size: clamp(2rem, 7vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: -.045em;
+      line-height: 1.15;
+    }
+    .license-heading h1 span {
+      color: #b27b62;
+      font-size: .62em;
+      letter-spacing: 0;
+    }
+    .license-english {
+      margin: 1rem 0 .5rem;
+      color: #858078;
+      font-family: "Nunito", sans-serif;
+      font-size: .95rem;
+      line-height: 1.6;
+    }
+    .license-chinese {
+      margin: 0;
+      color: #5d5a54;
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+    .license-divider {
+      width: 48px;
+      height: 2px;
+      margin: 2rem auto;
+      background: #b27b62;
+    }
+    .license-terms h2 {
+      margin: 0 0 1rem;
+      color: #34495e;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+    .license-terms ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .license-terms li {
+      display: grid;
+      grid-template-columns: 2.5rem 1fr;
+      gap: .75rem;
+      align-items: start;
+      padding: 1rem 0;
+      border-top: 1px solid #ebe6de;
+    }
+    .term-number {
+      padding-top: .15rem;
+      color: #b27b62;
+      font-family: "Nunito", sans-serif;
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+    }
+    .license-terms li p {
+      margin: 0;
+      color: #4c5358;
+      line-height: 1.9;
+    }
+    @media (max-width: 480px) {
+      .license-page {
+        margin: 0 auto 2rem;
+        padding: 1.5rem 1.15rem;
+      }
+      .license-english { font-size: .85rem; }
+      .license-terms li { grid-template-columns: 2rem 1fr; gap: .5rem; }
+    }
+  </style>
 </Base>
