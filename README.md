@@ -25,11 +25,11 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 
 
 ## 最近更新
+- [有些忙碌，值得珍惜](https://github.com/myogg/moon/issues/34)--2027-01-01
 - [古人的跨年贺词有多美？](https://github.com/myogg/moon/issues/33)--2026-12-31
 - [我也想做一个周刊](https://github.com/myogg/moon/issues/32)--2026-12-31
 - [哈勃发现一颗正被母星磁虹吸的行星](https://github.com/myogg/moon/issues/31)--2026-12-30
 - [韦伯望远镜找到迄今最遥远快速射电暴的宿主星系](https://github.com/myogg/moon/issues/30)--2026-12-30
-- [逛博客时发现的一句话](https://github.com/myogg/moon/issues/29)--2026-12-30
 ## 技术文章
 
 - [哈勃发现一颗正被母星磁虹吸的行星](https://github.com/myogg/moon/issues/31)--2026-12-30
@@ -49,13 +49,14 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 - [哪个解释，让你从此换了个角度看世界？](https://github.com/myogg/moon/issues/22)--2026-12-28
 ## 日记
 
+- [有些忙碌，值得珍惜](https://github.com/myogg/moon/issues/34)--2027-01-01
 - [古人的跨年贺词有多美？](https://github.com/myogg/moon/issues/33)--2026-12-31
 - [我也想做一个周刊](https://github.com/myogg/moon/issues/32)--2026-12-31
 - [逛博客时发现的一句话](https://github.com/myogg/moon/issues/29)--2026-12-30
 - [2027，重新出发](https://github.com/myogg/moon/issues/28)--2026-12-30
-- [岁月有声，见字如面](https://github.com/myogg/moon/issues/27)--2026-12-29
 <details><summary>显示更多</summary>
 
+- [岁月有声，见字如面](https://github.com/myogg/moon/issues/27)--2026-12-29
 - [你的 WorkBuddy 来信已送达！](https://github.com/myogg/moon/issues/26)--2026-12-29
 - [放假了，2027年见！](https://github.com/myogg/moon/issues/25)--2026-12-29
 - [依然要和世界相爱一场](https://github.com/myogg/moon/issues/18)--2026-12-25
