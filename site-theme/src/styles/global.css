@@ -17,7 +17,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 img { max-width: 100%; height: auto; vertical-align: middle; }
 .container { width: 800px; margin: 0 auto; padding-bottom: 4rem; }
 #header { display: flex; justify-content: space-between; min-height: 88px; padding: 20px; }
-.logo { flex: 1 1 auto; font-family: "Nunito", sans-serif; font-weight: 600; }
+.logo { flex: 1 1 auto; font-family: "Nunito", sans-serif; font-size: 0; font-weight: 600; }
 .menu { align-self: flex-start; }
 .menu ul { display: flex; flex-wrap: wrap; gap: 0 8px; margin: 0; padding: 0 25px 0 0; list-style: none; }
 .menu li, .post__title { position: relative; overflow: hidden; }
