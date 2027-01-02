@@ -25,20 +25,21 @@ My personal blog([About Me](https://github.com/myogg/moon/issues/1) using issues
 
 
 ## 最近更新
+- [2026 年可能是程序员停止手写代码的第一年](https://github.com/myogg/moon/issues/36)--2027-01-02
 - [万达广场看秦腔](https://github.com/myogg/moon/issues/35)--2027-01-01
 - [有些忙碌，值得珍惜](https://github.com/myogg/moon/issues/34)--2027-01-01
 - [古人的跨年贺词有多美？](https://github.com/myogg/moon/issues/33)--2026-12-31
 - [我也想做一个周刊](https://github.com/myogg/moon/issues/32)--2026-12-31
-- [哈勃发现一颗正被母星磁虹吸的行星](https://github.com/myogg/moon/issues/31)--2026-12-30
 ## 技术文章
 
+- [2026 年可能是程序员停止手写代码的第一年](https://github.com/myogg/moon/issues/36)--2027-01-02
 - [哈勃发现一颗正被母星磁虹吸的行星](https://github.com/myogg/moon/issues/31)--2026-12-30
 - [韦伯望远镜找到迄今最遥远快速射电暴的宿主星系](https://github.com/myogg/moon/issues/30)--2026-12-30
 - [Anthropic 移除 Claude 桌面端反欺诈测试代码](https://github.com/myogg/moon/issues/24)--2026-12-29
 - [索尼 α7S IV 可能即将发布](https://github.com/myogg/moon/issues/23)--2026-12-29
-- [AI解决马桶水溅屁股难题](https://github.com/myogg/moon/issues/21)--2026-12-28
 <details><summary>显示更多</summary>
 
+- [AI解决马桶水溅屁股难题](https://github.com/myogg/moon/issues/21)--2026-12-28
 - [Google Antigravity 开放云端部署：用自然语言创建应用，最多可免费发布 10 个](https://github.com/myogg/moon/issues/20)--2026-12-27
 - [开发者 yetone 把 AI 垃圾账号收进苦役池](https://github.com/myogg/moon/issues/15)--2026-11-29
 - [macOS 版 Telegram 新增隐藏对话功能](https://github.com/myogg/moon/issues/14)--2026-11-20
